@@ -1,0 +1,88 @@
+/* Import font dari Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&');
+
+.lexend{
+    font-family: "Lexend", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+
+/* Style tabel */
+.table-container{
+    margin: 30px auto;
+    max-width: 95%;
+    overflow-x: auto; 
+}
+
+.table-bordered th,
+.table-bordered td {
+    border: 2px solid #311432;
+}
+
+/* Style button warna ungu dan hovernya */
+.btn-purple{
+    max-width: fit-content;
+    display: inline-block;
+    background-color: #E4A0F7;
+    color: #311432;
+    border: 3px solid #9966CB;
+    padding: 8px 16px; /* sedikit lebih besar */
+    font-size: 14px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 10px;
+    text-decoration: none;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    text-align: center;
+}
+
+.btn-purple:hover{
+    background-color: #B200ED;
+    color: white;
+}
+
+/* Style button warna pink dan hovernya */
+.btn-pinkeu{
+    max-width: fit-content;
+    display: inline-block;
+    background-color: #FCA3B7;
+    color: #311432;
+    border: 3px solid #B5338A;
+    padding: 8px 16px;
+    font-size: 14px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 10px;
+    text-decoration: none;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    text-align: center;
+}
+
+.btn-pinkeu:hover{
+    background-color: #DE3163;
+    color: white;
+}
+
+/* Style button warna tosca dan hovernya */
+.btn-tosca {
+    max-width: fit-content;
+    display: inline-block;
+    background-color: #98FB98;
+    color: #043927;
+    border: 1.5px solid #017961;
+    padding: 8px 16px; 
+    font-size: 14px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 10px;
+    text-decoration: none;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    text-align: center;
+}
+
+.btn-tosca:hover {
+    background-color: #3DB489;
+    color: white;
+}
+
